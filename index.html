@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WaveReach — WhatsApp Marketing Platform · FDG</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ===================== SIDEBAR ===================== -->
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-logo">
+        <svg viewBox="0 0 24 24" fill="none"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2Z" fill="#053b35"/><path d="M8.5 7.8c.2-.5.4-.5.6-.5h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3-.1.5.2.4.7 1.2 1.5 1.9.9.8 1.7 1.1 2 .1.1 0 .3 0 .4-.1l.7-.7c.2-.2.4-.2.6-.1l1.8.9c.2.1.3.2.3.4 0 .5-.2 1.4-.7 1.8-.4.4-1.4.8-2.4.5-1.3-.4-3-1.2-4.7-3-1.7-1.7-2.5-3.4-2.9-4.7-.2-1 .1-2 .5-2.4Z" fill="#053b35"/></svg>
+      </div>
+      <div class="brand-text"><b>WaveReach</b><span>by Fill Design Group</span></div>
+    </div>
+
+    <div class="workspace-switch" id="wsSwitch">
+      <div class="ws-avatar">MS</div>
+      <div class="ws-meta"><b>MedSpa Florida</b><span>Client workspace</span></div>
+      <svg class="chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 9 6 6 6-6"/></svg>
+    </div>
+
+    <nav class="nav">
+      <div class="nav-label">Agency</div>
+      <a class="nav-item" data-view="agency">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9v.01M9 12v.01M9 15v.01"/></svg>
+        Agency Overview <span class="badge">3</span>
+      </a>
+      <div class="nav-label">Main</div>
+      <a class="nav-item active" data-view="dashboard">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9" rx="1"/><rect x="14" y="3" width="7" height="5" rx="1"/><rect x="14" y="12" width="7" height="9" rx="1"/><rect x="3" y="16" width="7" height="5" rx="1"/></svg>
+        Dashboard
+      </a>
+      <a class="nav-item" data-view="contacts">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.9"/></svg>
+        Contacts
+      </a>
+      <a class="nav-item" data-view="campaigns">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 11 18-5v12L3 14v-3Z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>
+        Broadcasts
+      </a>
+      <a class="nav-item" data-view="inbox">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>
+        Team Inbox <span class="badge">6</span>
+      </a>
+      <div class="nav-label">Grow</div>
+      <a class="nav-item" data-view="leadcapture">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 11l19-9-9 19-2-8-8-2Z"/></svg>
+        Lead Capture
+      </a>
+      <a class="nav-item" data-view="ctwa">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+        Click-to-WhatsApp
+      </a>
+      <a class="nav-item" data-view="integrations">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><path d="M10 6.5h4a2 2 0 0 1 2 2V14M6.5 10v4a2 2 0 0 0 2 2H14"/></svg>
+        Integrations
+      </a>
+      <div class="nav-label">Build</div>
+      <a class="nav-item" data-view="templates">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+        Templates
+      </a>
+      <a class="nav-item" data-view="chatbot">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 8V4M8 2h8"/><circle cx="9" cy="14" r="1"/><circle cx="15" cy="14" r="1"/></svg>
+        Chatbot Builder
+      </a>
+      <a class="nav-item" data-view="analytics">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="m7 14 3-4 4 3 5-7"/></svg>
+        Analytics
+      </a>
+    </nav>
+
+    <div class="sidebar-foot">
+      <div class="ava">NG</div>
+      <div style="flex:1"><b>Neal Gupta</b><span>Agency Owner</span></div>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8fc7bd" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9Z"/></svg>
+    </div>
+  </aside>
+
+  <!-- ===================== MAIN ===================== -->
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn menu-toggle" id="menuToggle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button>
+      <div>
+        <h1 id="pageTitle">Dashboard</h1>
+        <div class="sub" id="pageSub">Overview of WhatsApp performance across your workspace</div>
+      </div>
+      <div class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+        <input placeholder="Search contacts, campaigns…">
+      </div>
+      <button class="icon-btn"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span class="dot"></span></button>
+      <button class="btn btn-primary" id="topCta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>New Broadcast</button>
+    </header>
+
+    <main class="content">
+
+      <!-- ========== DASHBOARD ========== -->
+      <section class="view active" id="view-dashboard">
+        <div class="grid cols-4 mb-18" id="statRow"></div>
+        <div class="grid cols-2 mb-18">
+          <div class="card">
+            <div class="card-h"><h3>Messages sent · last 7 days</h3><a class="link">View report</a></div>
+            <div class="bars" id="weekBars"></div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>Delivery breakdown</h3><a class="link">Details</a></div>
+            <div class="donut-wrap">
+              <div class="donut" id="donut">
+                <div class="center"><b>96.4%</b><span>Delivered</span></div>
+              </div>
+              <div class="legend" id="donutLegend"></div>
+            </div>
+          </div>
+        </div>
+        <div class="grid cols-2">
+          <div class="card">
+            <div class="card-h"><h3>Recent campaigns</h3><a class="link" data-view="campaigns">All broadcasts</a></div>
+            <div class="tbl-wrap"><table id="recentCampaigns"></table></div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>Conversation funnel</h3><span class="pill green">Live</span></div>
+            <div class="funnel" id="funnel"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CONTACTS ========== -->
+      <section class="view" id="view-contacts">
+        <div class="toolbar">
+          <div class="sec-title lead"><h2 style="font-size:16px">All Contacts</h2></div>
+          <div class="spacer"></div>
+          <button class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M3 17v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2"/></svg>Import CSV</button>
+          <button class="btn btn-ghost"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21V9m0 0 4 4m-4-4-4 4"/><path d="M3 7V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2"/></svg>Export</button>
+          <button class="btn btn-primary" onclick="openModal('contactModal')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Add Contact</button>
+        </div>
+        <div class="grid cols-4 mb-18" id="contactStats"></div>
+        <div class="card" style="padding:0">
+          <div style="padding:14px 18px; display:flex; gap:8px; flex-wrap:wrap; border-bottom:1px solid var(--border)">
+            <span class="chip active">All · 4,820</span>
+            <span class="chip">Leads · 1,204</span>
+            <span class="chip">Customers · 2,116</span>
+            <span class="chip">Opted-out · 88</span>
+            <span class="chip">VIP · 142</span>
+          </div>
+          <div class="tbl-wrap"><table id="contactsTable"></table></div>
+        </div>
+      </section>
+
+      <!-- ========== CAMPAIGNS / BROADCASTS ========== -->
+      <section class="view" id="view-campaigns">
+        <div class="grid cols-2 gap-16">
+          <div>
+            <div class="card mb-18">
+              <div class="steps">
+                <div class="step done"><span class="num">1</span><b>Audience</b></div>
+                <div class="step-line"></div>
+                <div class="step done"><span class="num">2</span><b>Template</b></div>
+                <div class="step-line"></div>
+                <div class="step active"><span class="num">3</span><b>Schedule</b></div>
+                <div class="step-line"></div>
+                <div class="step"><span class="num">4</span><b>Review</b></div>
+              </div>
+              <div class="field"><label>Campaign name</label><input value="June Reactivation — Botox Special"></div>
+              <div class="field">
+                <label>Audience segment</label>
+                <select><option>Leads · no booking in 30 days (1,204)</option><option>All customers (2,116)</option><option>VIP list (142)</option></select>
+                <div class="hint">Opted-out contacts are automatically excluded for compliance.</div>
+              </div>
+              <div class="field">
+                <label>Message template</label>
+                <select><option>reactivation_offer_v2 · Approved</option><option>appointment_reminder · Approved</option><option>welcome_intro · Approved</option></select>
+              </div>
+              <div class="grid cols-2">
+                <div class="field"><label>Send date</label><input type="date" value="2026-06-24"></div>
+                <div class="field"><label>Send time</label><input type="time" value="10:30"></div>
+              </div>
+              <div class="field">
+                <label>Throttle (number warm-up safe)</label>
+                <select><option>Gradual — 250 msg/hour (recommended)</option><option>Standard — 600 msg/hour</option><option>Max — tier limit</option></select>
+                <div class="hint">Tier 2 number · current limit 10,000 unique / 24h.</div>
+              </div>
+              <div class="flex gap-16" style="margin-top:8px">
+                <button class="btn btn-ghost">Save draft</button>
+                <button class="btn btn-primary" style="margin-left:auto" onclick="openModal('sendModal')">Schedule broadcast</button>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="card" style="display:flex; justify-content:center; padding:26px">
+              <div class="phone">
+                <div class="phone-screen">
+                  <div class="phone-top"><div class="pa">MS</div><div><b>MedSpa Florida</b><span>Business · typing…</span></div></div>
+                  <div class="phone-body">
+                    <div class="msg in" style="max-width:90%">
+                      <b>Hi {{1}} 👋 We miss you!</b><br>
+                      It's been a while since your last visit. Book a Botox session this week and get <b>20% off</b> + a free skin consult.
+                      <div class="tpl-btns"><div class="tb">📅 Book appointment</div><div class="tb">💬 Talk to us</div></div>
+                      <span class="time">10:30 AM</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="card mt-18">
+          <div class="card-h"><h3>All broadcasts</h3><a class="link">Filter</a></div>
+          <div class="tbl-wrap"><table id="broadcastsTable"></table></div>
+        </div>
+      </section>
+
+      <!-- ========== INBOX ========== -->
+      <section class="view" id="view-inbox">
+        <div class="inbox with-info">
+          <div class="chat-list">
+            <div class="chat-list-h"><input class="chat-search" placeholder="Search conversations…"></div>
+            <div class="chat-filters">
+              <span class="chip active">All</span><span class="chip">Unread</span><span class="chip">Mine</span><span class="chip">Bot</span>
+            </div>
+            <div class="threads" id="threads"></div>
+          </div>
+          <div class="chat-pane">
+            <div class="chat-head">
+              <div class="av-sm" style="background:#2f80ed">SR</div>
+              <div class="ch-meta"><b>Sofia Reyes</b><span>online</span></div>
+              <div class="ch-actions">
+                <button class="icon-btn btn-sm"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13 1.05.36 2.07.7 3a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.13-1.27a2 2 0 0 1 2.11-.45c.96.34 1.98.57 3 .7A2 2 0 0 1 22 16.92Z"/></svg></button>
+                <button class="icon-btn btn-sm"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/><circle cx="5" cy="12" r="1"/></svg></button>
+              </div>
+            </div>
+            <div class="messages" id="messages"></div>
+            <div class="composer">
+              <button class="icon-btn btn-sm" style="border:none"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--text-mute)" stroke-width="2"><path d="m21.44 11.05-9.19 9.19a6 6 0 0 1-8.49-8.49l9.19-9.19a4 4 0 0 1 5.66 5.66l-9.2 9.19a2 2 0 0 1-2.83-2.83l8.49-8.48"/></svg></button>
+              <input id="msgInput" placeholder="Type a message…">
+              <button class="send-btn" id="sendBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+            </div>
+          </div>
+          <div class="contact-info">
+            <div class="av-lg" style="background:#2f80ed">SR</div>
+            <div class="ci-name">Sofia Reyes</div>
+            <div class="ci-phone">+1 (305) 442-1180</div>
+            <div style="text-align:center"><span class="pill green">Lead</span> <span class="pill amber">Hot</span></div>
+            <div class="ci-section"><h5>Details</h5>
+              <div class="ci-row"><span>Source</span> Click-to-WhatsApp Ad</div>
+              <div class="ci-row"><span>Assigned</span> Maria L.</div>
+              <div class="ci-row"><span>Opt-in</span> ✓ Jun 18, 2026</div>
+              <div class="ci-row"><span>Last active</span> 2 min ago</div>
+            </div>
+            <div class="ci-section"><h5>Tags</h5>
+              <span class="tag">botox</span><span class="tag">miami</span><span class="tag">high-intent</span>
+            </div>
+            <div class="ci-section"><h5>AI summary</h5>
+              <div class="node-opt" style="margin:0">Interested in Botox pricing &amp; weekend availability. Qualified by AI · ready to book.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== TEMPLATES ========== -->
+      <section class="view" id="view-templates">
+        <div class="toolbar">
+          <div class="sec-title lead"><h2 style="font-size:16px">Message Templates</h2></div>
+          <div class="spacer"></div>
+          <span class="pill green">12 Approved</span><span class="pill amber">2 Pending</span><span class="pill red">1 Rejected</span>
+          <button class="btn btn-primary" onclick="openModal('templateModal')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>New Template</button>
+        </div>
+        <div class="tpl-grid" id="tplGrid"></div>
+      </section>
+
+      <!-- ========== CHATBOT BUILDER ========== -->
+      <section class="view" id="view-chatbot">
+        <div class="flow-toolbar">
+          <div class="sec-title lead" style="margin:0"><h2 style="font-size:16px">Welcome Flow · Lead Qualifier</h2></div>
+          <div style="flex:1"></div>
+          <span class="pill green">Active</span>
+          <button class="btn btn-ghost btn-sm">Test flow</button>
+          <button class="btn btn-primary btn-sm">Publish</button>
+        </div>
+        <div class="grid" style="grid-template-columns:220px 1fr; gap:16px">
+          <div class="card">
+            <div class="card-h"><h3 style="font-size:13px">Blocks</h3></div>
+            <div class="palette">
+              <div class="palette-item"><div class="pi-ico" style="background:rgba(18,140,126,.14); color:var(--wa-teal)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg></div>Trigger</div>
+              <div class="palette-item"><div class="pi-ico" style="background:rgba(37,211,102,.14); color:var(--wa-green-dark)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div>Send message</div>
+              <div class="palette-item"><div class="pi-ico" style="background:rgba(241,168,60,.16); color:#c9851f"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M18 9v9M13 5v13M8 13v5"/></svg></div>Condition</div>
+              <div class="palette-item"><div class="pi-ico" style="background:rgba(47,128,237,.13); color:var(--blue)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M12 8V4"/></svg></div>AI reply</div>
+              <div class="palette-item"><div class="pi-ico" style="background:rgba(226,72,61,.12); color:var(--danger)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>Action / CRM</div>
+            </div>
+          </div>
+          <div class="flow-canvas">
+            <div class="node trigger" style="left:24px; top:24px">
+              <div class="node-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>Trigger · New conversation</div>
+              <div class="node-body">When a contact messages or clicks a CTWA ad.</div>
+            </div>
+            <div class="node message" style="left:310px; top:24px">
+              <div class="node-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg>Welcome message</div>
+              <div class="node-body">"Hi 👋 Thanks for reaching out! What are you interested in?"
+                <div class="node-opt">💉 Treatments</div>
+                <div class="node-opt">💲 Pricing</div>
+                <div class="node-opt">📅 Book a visit</div>
+              </div>
+            </div>
+            <div class="node condition" style="left:310px; top:268px">
+              <div class="node-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/></svg>AI intent check</div>
+              <div class="node-body">Classify intent &amp; qualify lead score.</div>
+            </div>
+            <div class="node action" style="left:600px; top:268px">
+              <div class="node-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="8" width="18" height="12" rx="2"/></svg>If hot → handoff</div>
+              <div class="node-body">Assign to human agent + create CRM lead + tag "hot".</div>
+            </div>
+            <svg style="position:absolute; inset:0; pointer-events:none; width:100%; height:100%">
+              <path d="M254 60 L310 60" stroke="#9fb8b2" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+              <path d="M420 175 L420 268" stroke="#9fb8b2" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+              <path d="M540 305 L600 305" stroke="#9fb8b2" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+              <defs><marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#9fb8b2"/></marker></defs>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== ANALYTICS ========== -->
+      <section class="view" id="view-analytics">
+        <div class="grid cols-4 mb-18" id="analyticsStats"></div>
+        <div class="grid cols-2 mb-18">
+          <div class="card">
+            <div class="card-h"><h3>Campaign performance</h3><a class="link">Last 30 days</a></div>
+            <div class="bars" id="campaignBars"></div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>Read &amp; reply rates</h3></div>
+            <div id="rateRows"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>Per-campaign breakdown</h3><a class="link">Export CSV</a></div>
+          <div class="tbl-wrap"><table id="analyticsTable"></table></div>
+        </div>
+      </section>
+
+      <!-- ========== AGENCY OVERVIEW ========== -->
+      <section class="view" id="view-agency">
+        <div class="grid cols-4 mb-18" id="agencyStats"></div>
+        <div class="grid cols-2 mb-18">
+          <div class="card">
+            <div class="card-h"><h3>Messages across all clients · 7 days</h3><a class="link">Report</a></div>
+            <div class="bars" id="agencyBars"></div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>Revenue by client (MRR)</h3><span class="pill green">Live</span></div>
+            <div class="funnel" id="agencyMrr"></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-h"><h3>Client workspaces</h3><button class="btn btn-primary btn-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Add client</button></div>
+          <div class="tbl-wrap"><table id="agencyTable"></table></div>
+        </div>
+      </section>
+
+      <!-- ========== LEAD CAPTURE ========== -->
+      <section class="view" id="view-leadcapture">
+        <div class="grid cols-4 mb-18" id="leadStats"></div>
+        <div class="grid cols-2 gap-16">
+          <div class="card">
+            <div class="card-h"><h3>Capture link &amp; QR</h3><span class="pill green">Active</span></div>
+            <div class="field"><label>Your wa.me link</label>
+              <div style="display:flex;gap:8px">
+                <input id="waLink" value="https://wa.me/13055550123?text=Hi%20MedSpa%2C%20I%27d%20like%20info" readonly>
+                <button class="btn btn-ghost" onclick="copyLink()">Copy</button>
+              </div>
+              <div class="hint">Pre-filled message routes new chats straight into the “New Lead” bot flow.</div>
+            </div>
+            <div class="field"><label>Pre-filled message</label><input value="Hi MedSpa, I'd like info"></div>
+            <div class="field"><label>Auto-assign captured leads to</label>
+              <select><option>Segment: Leads + tag “web”</option><option>Segment: VIP waitlist</option></select>
+            </div>
+            <div style="display:flex;gap:18px;align-items:center;margin-top:6px">
+              <div style="width:128px;height:128px;border:1px solid var(--border);border-radius:12px;padding:10px;background:#fff" id="qrBox"></div>
+              <div>
+                <b style="font-size:13.5px">Scan-to-chat QR</b>
+                <p style="font-size:12.5px;color:var(--text-mute);margin:4px 0 10px">Print on flyers, packaging, receipts or storefront.</p>
+                <button class="btn btn-ghost btn-sm">Download PNG</button>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>Embeddable capture widgets</h3></div>
+            <label class="check-row"><input type="checkbox" checked> <span><b>Website chat bubble</b> — floating WhatsApp button (bottom-right)</span></label>
+            <label class="check-row"><input type="checkbox" checked> <span><b>Landing page form</b> — name + phone → opt-in → WhatsApp</span></label>
+            <label class="check-row"><input type="checkbox"> <span><b>Facebook / IG lead form sync</b> — auto-import via Meta</span></label>
+            <label class="check-row"><input type="checkbox"> <span><b>Comment-to-DM</b> — keyword reply opens WhatsApp chat</span></label>
+            <div class="card-h" style="margin-top:18px"><h3 style="font-size:14px">Recently captured</h3><a class="link" data-view="contacts">All contacts</a></div>
+            <div class="tbl-wrap"><table id="leadTable"></table></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== CLICK-TO-WHATSAPP ========== -->
+      <section class="view" id="view-ctwa">
+        <div class="grid cols-4 mb-18" id="ctwaStats"></div>
+        <div class="grid cols-2 gap-16">
+          <div class="card">
+            <div class="card-h"><h3>Build a CTWA ad link</h3></div>
+            <div class="field"><label>Campaign source</label>
+              <select><option>Meta Ads — Instagram Feed</option><option>Meta Ads — Facebook Feed</option><option>Google / wa.me</option></select>
+            </div>
+            <div class="field"><label>Landing flow</label>
+              <select><option>Welcome Flow · Lead Qualifier</option><option>Booking bot</option><option>Human agent</option></select>
+            </div>
+            <div class="field"><label>Tracking ref (CTWA payload)</label><input value="ig_botox_jun26"></div>
+            <div class="field"><label>Generated ad link</label>
+              <div style="display:flex;gap:8px">
+                <input value="https://wa.me/13055550123?text=ig_botox_jun26" readonly>
+                <button class="btn btn-ghost" onclick="copyLink()">Copy</button>
+              </div>
+              <div class="hint">Paste into your Meta ad’s “Send message” destination. Conversions attribute back here automatically.</div>
+            </div>
+            <button class="btn btn-primary">Generate &amp; save link</button>
+          </div>
+          <div class="card">
+            <div class="card-h"><h3>Active CTWA campaigns</h3><a class="link" data-view="analytics">Analytics</a></div>
+            <div class="tbl-wrap"><table id="ctwaTable"></table></div>
+            <div class="card-h" style="margin-top:18px"><h3 style="font-size:14px">Cost per lead (last 30d)</h3></div>
+            <div class="bars" id="ctwaBars"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ========== INTEGRATIONS / CRM ========== -->
+      <section class="view" id="view-integrations">
+        <div class="toolbar">
+          <div class="sec-title lead"><h2 style="font-size:16px">Integrations</h2></div>
+          <div class="spacer"></div>
+          <span class="pill green">4 connected</span>
+          <button class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>Browse all</button>
+        </div>
+        <div class="grid cols-3" id="integrationGrid"></div>
+        <div class="card mt-18">
+          <div class="card-h"><h3>Webhook &amp; API access</h3><span class="pill teal">REST + Webhooks</span></div>
+          <div class="field"><label>Inbound webhook (new message → your system)</label>
+            <div style="display:flex;gap:8px"><input value="https://api.wavereach.io/hooks/ws_med_8842" readonly><button class="btn btn-ghost" onclick="copyLink()">Copy</button></div>
+          </div>
+          <div class="field"><label>API key</label>
+            <div style="display:flex;gap:8px"><input value="wvr_live_••••••••••••••••3a91" readonly><button class="btn btn-ghost">Reveal</button></div>
+            <div class="hint">Use with n8n, Zapier or custom backends. Events: message.received, lead.created, campaign.sent.</div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+</div>
+
+<!-- ===================== MODALS ===================== -->
+<div class="modal-back" id="contactModal">
+  <div class="modal">
+    <div class="modal-h"><h3>Add Contact</h3><button class="x-btn" onclick="closeModal('contactModal')">✕</button></div>
+    <div class="modal-b">
+      <div class="grid cols-2"><div class="field"><label>First name</label><input placeholder="Sofia"></div><div class="field"><label>Last name</label><input placeholder="Reyes"></div></div>
+      <div class="field"><label>WhatsApp number</label><input placeholder="+1 (305) 000-0000"></div>
+      <div class="field"><label>Segment</label><select><option>Lead</option><option>Customer</option><option>VIP</option></select></div>
+      <label class="check-row"><input type="checkbox" checked> <span>Contact has opted in to receive WhatsApp messages</span></label>
+    </div>
+    <div class="modal-f"><button class="btn btn-ghost" onclick="closeModal('contactModal')">Cancel</button><button class="btn btn-primary" onclick="closeModal('contactModal')">Save contact</button></div>
+  </div>
+</div>
+
+<div class="modal-back" id="sendModal">
+  <div class="modal" style="max-width:440px">
+    <div class="modal-h"><h3>Confirm broadcast</h3><button class="x-btn" onclick="closeModal('sendModal')">✕</button></div>
+    <div class="modal-b">
+      <p style="font-size:13.5px; color:var(--text-soft)">You're about to schedule <b>June Reactivation — Botox Special</b> to <b>1,204 contacts</b> for <b>Jun 24, 10:30 AM</b>.</p>
+      <div class="node-opt" style="margin-top:14px">✓ Template approved · ✓ Opt-outs excluded · ✓ Within Tier 2 limit (10k/24h)</div>
+    </div>
+    <div class="modal-f"><button class="btn btn-ghost" onclick="closeModal('sendModal')">Back</button><button class="btn btn-primary" onclick="closeModal('sendModal')">Confirm &amp; schedule</button></div>
+  </div>
+</div>
+
+<div class="modal-back" id="templateModal">
+  <div class="modal">
+    <div class="modal-h"><h3>New Message Template</h3><button class="x-btn" onclick="closeModal('templateModal')">✕</button></div>
+    <div class="modal-b">
+      <div class="grid cols-2"><div class="field"><label>Template name</label><input placeholder="reactivation_offer_v3"></div><div class="field"><label>Category</label><select><option>Marketing</option><option>Utility</option><option>Authentication</option></select></div></div>
+      <div class="field"><label>Language</label><select><option>English (US)</option><option>Spanish</option></select></div>
+      <div class="field"><label>Body</label><textarea rows="4" placeholder="Hi {{1}}, ...">Hi {{1}} 👋 Book this week and get 20% off your next visit!</textarea><div class="hint">Submitted to Meta for approval · usually under 1 hour.</div></div>
+    </div>
+    <div class="modal-f"><button class="btn btn-ghost" onclick="closeModal('templateModal')">Cancel</button><button class="btn btn-primary" onclick="closeModal('templateModal')">Submit for approval</button></div>
+  </div>
+</div>
+
+<div class="modal-back" id="wsModal">
+  <div class="modal" style="max-width:420px">
+    <div class="modal-h"><h3>Switch workspace</h3><button class="x-btn" onclick="closeModal('wsModal')">✕</button></div>
+    <div class="modal-b" id="wsList"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
